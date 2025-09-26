@@ -1,0 +1,16 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "decimals": 18,
+  "description": "Representative token deployed on Binance Smart Chain (BEP20). Displayed price: 1 USD (informational only, not an algorithmic stablecoin).",
+  "website": "https://tether.to",
+  "image": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xdAC17F958D2ee523a2206206994597C13D831ec7/logo.png",
+  "price_displayed": "1 USD",
+  "explorer": "https://bscscan.com/token/<YOUR_CONTRACT_ADDRESS>",
+  "tags": [
+    "stablecoin",
+    "erc20",
+    "bep20",
+    "usdt"
+  ]
+}
